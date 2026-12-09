@@ -1,6 +1,6 @@
 services:
   app:
-    image: alubbock/thunorweb:latest
+    image: alubbock/thunorweb:v0.8.0
   nginx:
     image: nginx:mainline
     ports:
